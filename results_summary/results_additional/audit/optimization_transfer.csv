@@ -1,0 +1,4 @@
+a,b,delta,tasks,win,loss,p,dz,rb,katki,tox21,sider
+AGVE-Desc,AGVEdef-Desc,-0.000106,39,16,23,0.476577,-0.079494,-0.133333,PARAMETRE (ayni gorunum: desc),-0.00018,-7.3e-05
+AGVE-MV,AGVE-Desc,0.005699,39,30,9,0.000138,0.528146,0.669231,COK-GORUNUM (ayni parametre),0.005731,0.005684
+AGVE-MV,AGVEdef-Desc,0.005593,39,31,8,7.3e-05,0.550405,0.692308,ikisi birlikte,0.005551,0.005611

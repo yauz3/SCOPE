@@ -1,0 +1,13 @@
+dataset,view_a,view_b,dist_rank_corr
+sider,desc,ecfp,0.3801
+sider,desc,maccs,0.0965
+sider,desc,label_profile,0.0378
+sider,ecfp,maccs,0.6067
+sider,ecfp,label_profile,0.1197
+sider,maccs,label_profile,0.1434
+tox21,desc,ecfp,0.3428
+tox21,desc,maccs,0.1271
+tox21,desc,label_profile,0.0977
+tox21,ecfp,maccs,0.5924
+tox21,ecfp,label_profile,-0.0738
+tox21,maccs,label_profile,-0.1114

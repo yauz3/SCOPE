@@ -1,0 +1,5 @@
+target_auc,AGVE-DE,AGVE-DM,AGVE-Desc,AGVE-ECFP,AGVE-EM,AGVE-MACCS,AGVE-MV,AGVEdef-Desc,ET-ECFP,GNB-Desc,GP-Tanimoto,LR-ECFP,ProtoNet-T,RF-ECFP,SVM-Tanimoto,ShrinkLDA-Desc,kNN-Tanimoto
+0.6,25.0,25.0,30.0,,30.0,,20.0,30.0,30.0,,,30.0,,30.0,,,
+0.65,,,,,,,,,,,,,,,,,
+0.7,,,,,,,,,,,,,,,,,
+0.75,,,,,,,,,,,,,,,,,

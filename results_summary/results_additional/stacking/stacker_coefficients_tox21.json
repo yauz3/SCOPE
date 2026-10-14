@@ -1,0 +1,45 @@
+{
+  "Stack-K": {
+    "RF-ECFP": -0.0056,
+    "ET-ECFP": -0.1924,
+    "LR-ECFP": 1.4221,
+    "SVM-Tanimoto": 2.1205
+  },
+  "Stack-KA": {
+    "RF-ECFP": 0.211,
+    "ET-ECFP": -0.2142,
+    "LR-ECFP": 0.975,
+    "SVM-Tanimoto": 1.2201,
+    "AGVE-MV": 0.9728
+  },
+  "Stack-LOMO(-RF-ECFP)": {
+    "ET-ECFP": -0.1543,
+    "LR-ECFP": 1.2343,
+    "SVM-Tanimoto": 1.0998,
+    "AGVE-MV": 0.9585
+  },
+  "Stack-LOMO(-ET-ECFP)": {
+    "RF-ECFP": -0.0512,
+    "LR-ECFP": 0.858,
+    "SVM-Tanimoto": 1.138,
+    "AGVE-MV": 0.964
+  },
+  "Stack-LOMO(-LR-ECFP)": {
+    "RF-ECFP": 0.5506,
+    "ET-ECFP": -0.1861,
+    "SVM-Tanimoto": 1.6522,
+    "AGVE-MV": 1.0186
+  },
+  "Stack-LOMO(-SVM-Tanimoto)": {
+    "RF-ECFP": -0.0024,
+    "ET-ECFP": -0.1566,
+    "LR-ECFP": 1.6332,
+    "AGVE-MV": 1.1449
+  },
+  "Stack-LOMO(-AGVE-MV)": {
+    "RF-ECFP": -0.0056,
+    "ET-ECFP": -0.1924,
+    "LR-ECFP": 1.4221,
+    "SVM-Tanimoto": 2.1205
+  }
+}

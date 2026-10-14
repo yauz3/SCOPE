@@ -1,0 +1,30 @@
+{
+  "script": "05",
+  "config": {
+    "datasets": "sider,tox21",
+    "ref": "AGVE-MV",
+    "metric": "auc",
+    "hypotheses": {
+      "H1": "AULC(2-10) ustunlugu: AGVE-MV > onceden belirlenmis en iyi klasik referans (gorev duzeyinde eslestirilmis Wilcoxon)",
+      "H2": "Dusuk benzerlik avantaji: S_max < 0.3 bandinda delta AUC(AGVE-MV - en iyi klasik) > 0",
+      "H3": "Tamamlayicilik: AULC(Stack_klasik+AGVE) > AULC(Stack_klasik)"
+    }
+  },
+  "config_hash": "35932e754794",
+  "environment": {
+    "python": "3.13.11",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "agve": "5.5.0-frozen",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "rdkit": "2026.03.6",
+    "matplotlib": "3.11.2",
+    "statsmodels": "0.15.0",
+    "tabpfn": null
+  },
+  "frozen_config_id": "stage_b:B0011",
+  "frozen_hash": "a5866a75fac6",
+  "written": "2026-10-09 05:11:52"
+}

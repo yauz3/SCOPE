@@ -1,0 +1,18 @@
+          Mixed Linear Model Regression Results
+=========================================================
+Model:            MixedLM Dependent Variable: auc        
+No. Observations: 111150  Method:             REML       
+No. Groups:       39      Scale:              0.0036     
+Min. group size:  2850    Log-Likelihood:     154072.9294
+Max. group size:  2850    Converged:          Yes        
+Mean group size:  2850.0                                 
+---------------------------------------------------------
+                Coef. Std.Err.   z    P>|z| [0.025 0.975]
+---------------------------------------------------------
+Intercept       0.508    0.008 59.778 0.000  0.491  0.524
+is_ref          0.008    0.001  6.110 0.000  0.005  0.010
+logn            0.026    0.000 95.029 0.000  0.026  0.027
+is_ref:logn     0.003    0.001  4.354 0.000  0.001  0.004
+Group Var       0.003    0.011                           
+=========================================================
+

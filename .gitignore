@@ -1,0 +1,23 @@
+# Kok seviyedeki buyuk cikti klasorleri (bastaki / onemli: alt klasorlerdeki
+# ayni isimli klasorler, ornegin results_summary/results/, etkilenmesin)
+/results/
+/results_additional/
+/results_quick*/
+/data/
+/logs/
+.backup_*/
+_shards_*/
+
+# buyuk ikili ciktilar, nerede olursa olsun
+*.csv.gz
+*.parquet
+*.npz
+*.pkl
+*.joblib
+*.zip
+*.rar
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,80 @@
+{
+  "selected_config_id": "stage_b:B0011",
+  "rule": "veri seti duzeyinde 1-SE + DEFAULT'a en kucuk uzaklik",
+  "metric": "auc",
+  "stages": [
+    "results/ofat",
+    "results/stage_b"
+  ],
+  "selection_info": {
+    "best": "stage_b:B0136",
+    "best_delta": 0.008965062567874885,
+    "se": 0.0023117274710961247,
+    "threshold": 0.00665333509677876,
+    "n_equivalent": 50,
+    "picked_delta": 0.007125889302277301,
+    "picked_distance": 8
+  },
+  "lodo_mean_gain": 0.007125889302277301,
+  "is_default": false,
+  "config": {
+    "weights": [
+      0.575,
+      0.125,
+      0.3
+    ],
+    "fw_sharpness_grid": [
+      2.0,
+      8.0,
+      32.0,
+      128.0,
+      512.0
+    ],
+    "fw_sep_power": 0.0,
+    "fw_alpha": -3.0,
+    "fw_min_frac": 0.15,
+    "fw_max_subsets_per_size": 10,
+    "fw_n_pairs": 20,
+    "fw_n_pair_candidates": 60,
+    "fw_default_pair_share": "by_d",
+    "fw_share_grid": [
+      0.0,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "fw_fs_tau": 0.1,
+    "fw_feat_sharp": "soft",
+    "fw_pool": "arith",
+    "fw_ood_scale": 1000000000.0,
+    "fw_loo_min_n": 4,
+    "full_sharpness_grid": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "full_sep_power": 0.0,
+    "full_alpha": -1.0,
+    "full_min_frac": 0.4,
+    "full_max_subsets_per_size": 10,
+    "stump_tau": 0.1,
+    "stump_gain_power": 1.0,
+    "stump_feat_power": 1.0,
+    "fw_pair_select": "random",
+    "fw_scale_source": "subset",
+    "fw_T_grid": [
+      1.0,
+      0.8,
+      0.65,
+      0.5,
+      0.4,
+      0.3
+    ],
+    "fw_one_se": true,
+    "full_loo_min_n": 4,
+    "stump_laplace": 0.5
+  }
+}

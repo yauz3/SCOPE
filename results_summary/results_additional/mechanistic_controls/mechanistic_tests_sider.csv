@@ -1,0 +1,11 @@
+grup,a,b,delta,tasks,win,loss,p,dz,rb,p_holm
+A: ayni-bilgi cok-gorunum,AGVE-MV,Classical-MV,-0.001508,27,10,17,0.085933,-0.339667,-0.380952,0.2578
+A: ayni-bilgi cok-gorunum,AGVE-MV,RF-MV,-0.002098,27,10,17,0.02294,-0.497993,-0.497354,0.137641
+A: ayni-bilgi cok-gorunum,AGVE-MV,ET-MV,-0.001759,27,9,18,0.033995,-0.419103,-0.465608,0.137641
+A: ayni-bilgi cok-gorunum,AGVE-MV,LR-MV,0.000766,27,18,9,0.279242,0.164173,0.243386,0.558484
+B: topluluk kazanci,K+AGVE-Desc,K,0.00254,27,19,8,0.000381,0.872557,0.740741,0.003046
+B: topluluk kazanci,K+RF-Desc,K,0.003088,27,21,6,0.000162,0.834102,0.777778,0.001462
+B: topluluk kazanci,K+ET-Desc,K,0.00279,27,20,7,0.002967,0.61891,0.634921,0.020768
+B: topluluk kazanci,K+LR-Desc,K,-0.000871,27,11,16,0.441044,-0.178887,-0.174603,0.558484
+B: topluluk kazanci,K+AGVE-MV,K,0.002264,27,23,4,6e-06,0.996824,0.89418,5.5e-05
+B: KRITIK — AGVE mi temsil mi,K+AGVE-Desc,K+RF-Desc,-0.000548,27,8,19,0.02454,-0.448762,-0.492063,0.137641

@@ -1,0 +1,7 @@
+a,b,delta,tasks,win,loss,p,dz,p_holm
+AGVE-tam,yalniz-FW,-0.00058,6,2,4,0.4375,-0.437239,0.875
+AGVE-tam,yalniz-tamVor,0.008007,6,6,0,0.03125,1.017695,0.1875
+AGVE-tam,yalniz-stump,0.002503,6,5,1,0.09375,0.922781,0.375
+AGVE-tam,FW+tamVor,9.4e-05,6,2,4,1.0,0.068742,1.0
+AGVE-tam,FW+stump,-0.00057,6,2,4,0.21875,-0.614378,0.65625
+AGVE-tam,tamVor+stump,0.003207,6,5,1,0.0625,1.504269,0.3125

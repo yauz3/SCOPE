@@ -1,0 +1,6 @@
+kume,n,pay,mean_smax,median_smax,dusuk_benzerlik_pay,yeni_iskele_pay,pozitif_pay,ort_n
+"A-kurtarma (AGVE dogru, butun klasikler yanlis)",28411,0.0741,0.1272,0.1233,0.9987,0.8846,0.7216,6.6607
+"A-kayip (AGVE yanlis, butun klasikler dogru)",22847,0.0596,0.13,0.1268,0.9984,0.8816,0.3417,7.1758
+hepsi yanlis,121400,0.3166,0.1489,0.1373,0.9807,0.8877,0.5489,6.9447
+hepsi dogru,138945,0.3624,0.1529,0.1384,0.9749,0.8939,0.5912,7.0131
+TUM sorgular,383400,1.0,0.1453,0.1348,0.9842,0.8988,0.5679,6.9937

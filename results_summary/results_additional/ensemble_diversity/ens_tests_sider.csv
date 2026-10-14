@@ -1,0 +1,12 @@
+grup,a,b,delta,tasks,win,loss,p,dz,rb,p_holm
+1: eslesik standalone,A,R,-0.002098,27,10,17,0.02294,-0.497993,-0.497354,0.206462
+1: eslesik standalone,A,E,-0.001759,27,9,18,0.033995,-0.419103,-0.465608,0.23924
+1: eslesik standalone,A,L,0.000766,27,18,9,0.279242,0.164173,0.243386,1.0
+3: C3+A vs C3,A+R+E+L,R+E+L,9.5e-05,27,15,12,0.279242,0.218882,0.243386,1.0
+3: KRITIK — agirlik-eslesik dorduncu uye,C3+0.25*AGVE-MV,C3+0.25*RF-MV,-0.000162,27,11,16,0.1286,-0.332712,-0.338624,0.771603
+3: KRITIK — agirlik-eslesik dorduncu uye,C3+0.25*AGVE-MV,C3+0.25*ET-MV,-0.000102,27,14,13,0.33614,-0.228713,-0.216931,1.0
+3: KRITIK — agirlik-eslesik dorduncu uye,C3+0.25*AGVE-MV,C3+0.25*LR-MV,0.000636,27,21,6,6.3e-05,0.870287,0.814815,0.000633
+3: C3+A vs en iyi tek uye,A+R+E+L,A,0.001604,27,18,9,0.029905,0.396958,0.47619,0.23924
+3: C3+A vs en iyi tek uye,A+R+E+L,R,-0.000494,27,9,18,0.13489,-0.279251,-0.333333,0.771603
+3: C3+A vs en iyi tek uye,A+R+E+L,E,-0.000156,27,13,14,0.644582,-0.136652,-0.10582,1.0
+3: C3+A vs en iyi tek uye,A+R+E+L,L,0.002369,27,24,3,0.0,1.318446,0.952381,5e-06

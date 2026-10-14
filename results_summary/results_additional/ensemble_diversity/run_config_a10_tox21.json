@@ -1,0 +1,82 @@
+{
+  "script": "a10_tox21",
+  "config": {
+    "dataset": "tox21",
+    "tasks": "all",
+    "n_tasks": 12,
+    "sizes": [
+      2,
+      4,
+      6,
+      10,
+      20
+    ],
+    "reps": 20,
+    "members": {
+      "A": "AGVE-MV",
+      "R": "RF-MV",
+      "E": "ET-MV",
+      "L": "LR-MV"
+    },
+    "views": [
+      "desc",
+      "ecfp",
+      "maccs"
+    ],
+    "band_min": 30,
+    "mv_tanimoto": {
+      "alpha": -2.0,
+      "min_frac": 0.25
+    },
+    "frozen_weights": [
+      0.575,
+      0.125,
+      0.3
+    ],
+    "subsets": [
+      "A",
+      "R",
+      "E",
+      "L",
+      "A+R",
+      "A+E",
+      "A+L",
+      "R+E",
+      "R+L",
+      "E+L",
+      "A+R+E",
+      "A+R+L",
+      "A+E+L",
+      "R+E+L",
+      "A+R+E+L"
+    ],
+    "matched_controls": [
+      "C3+0.25*AGVE-MV",
+      "C3+0.25*RF-MV",
+      "C3+0.25*ET-MV",
+      "C3+0.25*LR-MV"
+    ],
+    "pred_sizes": [
+      4,
+      10
+    ],
+    "pred_reps": 5
+  },
+  "config_hash": "7e8730423367",
+  "environment": {
+    "python": "3.13.11",
+    "platform": "Linux-6.8.0-146-generic-x86_64-with-glibc2.39",
+    "agve": "5.5.0-frozen",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "rdkit": "2026.03.6",
+    "matplotlib": "3.11.2",
+    "statsmodels": "0.15.0",
+    "tabpfn": null
+  },
+  "frozen_config_id": "stage_b:B0011",
+  "frozen_hash": "a5866a75fac6",
+  "written": "2026-10-14 09:00:25"
+}

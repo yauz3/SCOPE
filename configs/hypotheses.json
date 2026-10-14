@@ -1,0 +1,30 @@
+{
+  "_not": "ONCEDEN BELIRLENMIS hipotezler ve analiz plani. Sonuclara bakilarak DEGISTIRILMEZ.",
+  "preregistered": "2026-10-01",
+  "primary_model": "AGVE-MV",
+  "primary_classical": ["RF-ECFP", "ET-ECFP", "LR-ECFP", "SVM-Tanimoto"],
+  "smalldata_baselines": ["ProtoNet-T", "GP-Tanimoto", "ShrinkLDA-Desc", "TabPFN-Desc"],
+  "learning_curve_sizes": [2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30],
+  "ultra_small": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "reps": {"small": 50, "large": 30, "large_from": 15},
+  "novelty_bands": [[0.0, 0.3], [0.3, 0.5], [0.5, 0.7], [0.7, 1.01]],
+  "primary_hypotheses": {
+    "H1": "AULC(2-10) ustunlugu: AGVE-MV > onceden belirlenmis en iyi klasik referans (gorev duzeyinde eslestirilmis Wilcoxon)",
+    "H2": "Dusuk benzerlik avantaji: S_max < 0.3 bandinda delta AUC(AGVE-MV - en iyi klasik) > 0",
+    "H3": "Tamamlayicilik: AULC(Stack_klasik+AGVE) > AULC(Stack_klasik)"
+  },
+  "inference": {
+    "unit": "gorev (task)",
+    "procedure": "once gorev x n icin tekrarlarin ortalamasi, sonra gorevler uzerinde eslestirilmis Wilcoxon",
+    "multiplicity": "Holm, her (test seti, metrik) ailesi icinde",
+    "effect_sizes": ["Cohen dz", "rank-biserial"],
+    "secondary": ["her n icin delta AUC", "karma etkiler modeli: AUC ~ Model*log(n) + (1|Task)"]
+  },
+  "tracks": {
+    "yapi": "yalnizca hedef gorevin destek molekulleri",
+    "transfer": "+ meta-egitim gorevlerinin etiket profili (test gorevi etiketleri ASLA kullanilmaz)",
+    "on-egitimli": "harici veride on-egitilmis (TabPFN); ayri raporlanir",
+    "yayimlanmis": "makalelerden alinan meta-egitimli/on-egitimli derin modeller"
+  },
+  "frozen_model": "AGVE cekirdek parametreleri configs/frozen_config.json ile DONDURULDU; kimyasal sonuclara gore degistirilmez."
+}

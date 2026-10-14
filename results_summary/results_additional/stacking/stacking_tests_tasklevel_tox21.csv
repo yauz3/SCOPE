@@ -1,0 +1,10 @@
+a,b,delta,tasks,win,loss,p,dz,p_holm
+Stack-KA,Stack-K,0.02255,3,3,0,0.25,4.53426,1.0
+Stack-KA,AGVE-MV,-0.01376,3,0,3,0.25,-3.12801,1.0
+SoftVote-KA,SoftVote-K,0.01077,3,3,0,0.25,5.02283,1.0
+Stack-K,RF-ECFP,0.00206,3,3,0,0.25,1.17233,1.0
+Stack-KA,Stack-LOMO(-RF-ECFP),0.00016,3,2,1,0.5,0.91255,1.0
+Stack-KA,Stack-LOMO(-ET-ECFP),-0.00046,3,0,3,0.25,-1.06399,1.0
+Stack-KA,Stack-LOMO(-LR-ECFP),-0.0013,3,0,3,0.25,-2.38576,1.0
+Stack-KA,Stack-LOMO(-SVM-Tanimoto),-0.00297,3,0,3,0.25,-2.29942,1.0
+Stack-KA,Stack-LOMO(-AGVE-MV),0.02255,3,3,0,0.25,4.53426,1.0

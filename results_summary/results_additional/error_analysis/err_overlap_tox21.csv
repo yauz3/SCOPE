@@ -1,0 +1,7 @@
+tur,cift,jaccard,cift_hata,yalniz_a,yalniz_b,uyusmazlik
+AGVE-klasik,AGVE-MV|RF-MV,0.6368,0.3373,0.1295,0.0629,0.1924
+AGVE-klasik,AGVE-MV|ET-MV,0.6395,0.3344,0.1323,0.0562,0.1885
+AGVE-klasik,AGVE-MV|LR-MV,0.6414,0.3398,0.127,0.063,0.19
+klasik-klasik,RF-MV|ET-MV,0.8009,0.3517,0.0485,0.0389,0.0874
+klasik-klasik,RF-MV|LR-MV,0.7222,0.3367,0.0634,0.0661,0.1295
+klasik-klasik,ET-MV|LR-MV,0.7586,0.3423,0.0484,0.0606,0.1089

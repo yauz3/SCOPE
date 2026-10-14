@@ -1,0 +1,7 @@
+grup,a,b,delta,tasks,win,loss,p,dz,rb,p_holm
+4: Shapley — phi_full (v(bos)=0.5),AGVE-MV,RF-MV,-0.000994,27,9,18,0.020002,-0.497062,-0.507937,0.120011
+4: Shapley — phi_full (v(bos)=0.5),AGVE-MV,ET-MV,-0.000908,27,10,17,0.031896,-0.443689,-0.470899,0.14009
+4: Shapley — phi_full (v(bos)=0.5),AGVE-MV,LR-MV,0.000728,27,18,9,0.17752,0.272557,0.301587,0.190775
+4: Shapley — phi_nonempty,AGVE-MV,RF-MV,-0.000626,27,10,17,0.028018,-0.491108,-0.481481,0.14009
+4: Shapley — phi_nonempty,AGVE-MV,ET-MV,-0.000624,27,10,17,0.029905,-0.464185,-0.47619,0.14009
+4: Shapley — phi_nonempty,AGVE-MV,LR-MV,0.000715,27,18,9,0.095388,0.34832,0.37037,0.190775
