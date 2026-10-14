@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scope-classifier"
+version = "1.0.0"
+description = "SCOPE — interpretable classification from two to thirty labels, with an exact additive decomposition"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Sadettin Yavuz Ugurlu"}]
+keywords = ["small-data", "few-shot", "interpretability", "cheminformatics", "classifier"]
+dependencies = ["numpy>=1.21", "scipy>=1.7", "scikit-learn>=1.0"]
+
+[project.optional-dependencies]
+molecules = ["rdkit>=2022.9"]
+
+[project.urls]
+Repository = "https://github.com/yauz3/SCOPE"
+
+[tool.setuptools]
+packages = ["scope", "agve"]
